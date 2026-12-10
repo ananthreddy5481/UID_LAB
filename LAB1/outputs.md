@@ -20,7 +20,7 @@ Screenshots captured in the supplied lab archive for each HTML page:
 
 ## `learning_journey.html`
 
-![learning_journey.html](screenshots/inlab_learning_journey.png)
+![Uploading Screenshot 2026-12-10 at 20.50.54.png…]()
 
 ## `ecotech_summit.html`
 
