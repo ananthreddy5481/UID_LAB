@@ -20,7 +20,8 @@ Screenshots captured in the supplied lab archive for each HTML page:
 
 ## `learning_journey.html`
 
-![Uploading Screenshot 2026-12-10 at 20.50.54.png…]()
+<img width="1470" height="831" alt="Screenshot 2026-12-10 at 20 56 59" src="https://github.com/user-attachments/assets/c4e4fb1e-5bbc-4b25-8391-330b80667dda" />
+
 
 ## `ecotech_summit.html`
 
